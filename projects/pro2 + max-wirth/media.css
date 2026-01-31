@@ -1,0 +1,1038 @@
+/* // X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) {
+    nav {
+        width: 100%;
+        height: 200px;
+        /* background-color: black; */
+    }
+
+    /* .part1 logo{
+        width: 550px;
+        padding-left: 35px;
+    } */
+    .part1 ul {
+        gap: 40px;
+        padding-left: 0px;
+    }
+
+    .part1 li {
+        font-size: 19px;
+
+    }
+
+    nav {
+        /* padding-left: 100px; */
+        width: 100%;
+        height: 7%;
+    }
+
+    nav img {
+        width: 18%;
+    }
+
+    nav ul {
+        /* gap: 40px; */
+        padding-right: 90px;
+    }
+
+    nav ul li {
+        font-size: 20px;
+        letter-spacing: 1px;
+        font-weight: 400;
+    }
+
+    /* end nav bar  */
+
+
+    .food1 {
+        width: 35%;
+        top: 26%;
+        left: -0.1cm;
+    }
+
+    .food2 {
+        width: 35%;
+        top: 45%;
+        right: 0px;
+    }
+
+    .sy {
+        /* border: 1px solid black; */
+        position: absolute;
+        top: 0px;
+        right: 0px;
+        z-index: 0;
+
+    }
+
+    .sb {
+        /* border: 1px solid black; */
+        position: absolute;
+        bottom: 0px;
+        left: 0px;
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 26%;
+        z-index: 1;
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        z-index: 1;
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        z-index: 1;
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        z-index: 1;
+    }
+
+    .main-txt {
+        padding: 0% 9%;
+        margin: 0% 0% 0% 0%;
+        backdrop-filter: blur(1px);
+
+    }
+
+    /* part 2********************************************************************************************************** */
+
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.part2-txt {
+    width: 100%;
+    HEIGHT: 6%;
+    padding: 0% 0%;
+    margin: 7% 0% 2% 0%;
+}
+.part2-txt h1{
+    font-size: 33px;
+}
+.part2-txt p{
+    font-size: 17px;
+}
+
+.part2-post-parent {
+    width: 80%;
+    height: 44%;
+    padding: 4% 0%;
+    margin: 4% 0% 0% 0%;
+    gap: 5%;
+}
+
+.part2-post {
+    width: 25%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px #00000059;
+}
+
+.post-up {
+    width: 100%;
+    height: 70%;
+}
+
+.post-up img {
+    width: 100%;
+    /* padding: -10px 0px 0px 0px; */
+}
+
+.post2-down {
+    width: 100%;
+    height: 30%;
+    padding: 7% 0% 0% 0%;
+}
+
+.post2-down h4 {
+    font-size: 16px;
+
+}
+
+.post2-down h5 {
+    font-size: 14px;
+}
+
+
+
+.t-c {
+    width: 3%;
+    position: absolute;
+    top: 75%;
+    left: 12%;
+    z-index: 1;
+}
+
+.t-p {
+    width: 3%;
+    position: absolute;
+    top: 12%;
+    right: 30%;
+    z-index: 1;
+}
+
+.t-purple {
+    width: 3%;
+    position: absolute;
+    top: 30%;
+    right: 12%;
+    z-index: 1;
+}
+
+.t-yallow {
+    width: 3%;
+    position: absolute;
+    top: 20%;
+    left: 33%;
+    z-index: 1;
+}
+
+}
+
+
+/* // Large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) {
+    .part1 {
+        width: 1200px;
+        /* height: 55em; */
+        background-position-x: center;
+        overflow: hidden;
+    }
+    nav {
+        width: 100%;
+        height: 200px;
+        /* background-color: black; */
+    }
+
+    .part1 ul {
+        gap: 40px;
+        padding-right: 120px;
+    }
+
+
+    nav {
+        /* padding-left: 100px; */
+        width: 100%;
+        height: 7%;
+    }
+    /* end nav bar  */
+    .main-img{
+        overflow: hidden;
+    }
+
+    .food1 {
+        filter: blur(3px);
+    }
+
+    .food2 {
+        filter: blur(3px);
+
+    }
+
+    .sy {
+        filter: blur(1px);
+        
+    }
+
+    .sb {
+        filter: blur(1px);
+
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 24%;
+        filter: blur(1px);
+
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        filter: blur(1px);
+
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        filter: blur(1px);
+
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        filter: blur(1px);
+
+    }
+
+    .main-txt {
+        padding: 0% 6%;
+        margin: 0% 0% 0% -9%;    
+    }
+
+    
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.part2-txt {
+    width: 100%;
+    HEIGHT: 6%;
+    padding: 0% 0%;
+    margin: 7% 0% 2% 0%;
+}
+.part2-txt h1{
+    font-size: 33px;
+}
+.part2-txt p{
+    font-size: 17px;
+}
+
+.part2-post-parent {
+    width: 90%;
+    height: 41%;
+    padding: 4% 0%;
+    margin: 4% 0% 0% 0%;
+    gap: 5%;
+}
+
+.part2-post {
+    width: 25%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px #00000059;
+}
+
+.post-up {
+    width: 100%;
+    height: 70%;
+}
+
+.post-up img {
+    width: 100%;
+    /* padding: -10px 0px 0px 0px; */
+}
+
+.post2-down {
+    width: 100%;
+    height: 30%;
+    padding: 7% 0% 0% 0%;
+}
+
+.post2-down h4 {
+    font-size: 22px;
+
+}
+
+.post2-down h5 {
+    font-size: 17px;
+}
+
+
+
+.t-c {
+    width: 3%;
+    position: absolute;
+    top: 75%;
+    left: 12%;
+    z-index: 1;
+}
+
+.t-p {
+    width: 3%;
+    position: absolute;
+    top: 12%;
+    right: 30%;
+    z-index: 1;
+}
+
+.t-purple {
+    width: 3%;
+    position: absolute;
+    top: 30%;
+    right: 12%;
+    z-index: 1;
+}
+
+.t-yallow {
+    width: 3%;
+    position: absolute;
+    top: 20%;
+    left: 33%;
+    z-index: 1;
+}
+
+    
+}
+
+/* // Medium devices (tablets, less than 992px) */
+@media (max-width: 992px) {
+    .part1 {
+        width: 992px;
+        height: 868px;
+        background-position-x: center;
+    }
+    nav {
+        width: 100%;
+        height: 200px;
+    }
+
+    .part1 ul {
+        gap: 30px;
+        padding-right: 20px;
+    }
+
+
+    nav {
+        width: 100%;
+        height: 7%;
+    }
+    /* end nav bar  */
+
+
+    .food1 {
+        filter: blur(5px);
+    }
+
+    .food2 {
+        filter: blur(5px);
+
+    }
+
+    .sy {
+        filter: blur(2px);
+        
+    }
+
+    .sb {
+        filter: blur(2px);
+
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 24%;
+        filter: blur(2px);
+
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        filter: blur(2px);
+
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        filter: blur(2px);
+
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        filter: blur(2px);
+
+    }
+
+    .main-txt {
+        padding: 0% 1%;
+        margin: 0% 0% 0% 0%;    
+    }
+    .main-txt h1{
+        font-size: 40px;
+    }
+    .main-txt p{
+        font-size: 14px;
+    }
+
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.part2-txt {
+    width: 100%;
+    HEIGHT: 6%;
+    padding: 0% 0%;
+    margin: 14% 0% -2% 0%;
+}
+.part2-txt h1{
+    font-size: 33px;
+}
+.part2-txt p{
+    font-size: 17px;
+}
+
+.part2-post-parent {
+    width: 90%;
+    height: 37%;
+    padding: 4% 0%;
+    margin: 15% 0% 0% 0%;
+    gap: 4%;
+}
+
+.part2-post {
+    width: 25%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px #00000059;
+}
+
+.post-up {
+    width: 100%;
+    height: 70%;
+}
+
+.post-up img {
+    width: 100%;
+    /* padding: -10px 0px 0px 0px; */
+}
+
+.post2-down {
+    width: 100%;
+    height: 30%;
+    padding: 7% 0% 0% 0%;
+}
+
+.post2-down h4 {
+    font-size: 16px;
+
+}
+
+.post2-down h5 {
+    font-size: 14px;
+}
+
+
+
+.t-c {
+    width: 5%;
+    position: absolute;
+    top: 83%;
+    left: 12%;
+    z-index: 1;
+}
+
+.t-p {
+    width: 5%;
+    position: absolute;
+    top: 12%;
+    right: 30%;
+    z-index: 1;
+}
+
+.t-purple {
+    width: 5%;
+    position: absolute;
+    top: 30%;
+    right: 12%;
+    z-index: 1;
+}
+
+.t-yallow {
+    width: 5%;
+    position: absolute;
+    top: 33%;
+    left: 18%;
+    z-index: 1;
+}
+
+}
+
+/* // Small devices (landscape phones, less than 768px) */
+@media (max-width: 766px) {
+    .part1 {
+        width: 766px;
+        /* height: 103em; */
+        background-position-x: center;
+        overflow: hidden;
+    }
+
+    .link {
+        display: none;
+    }
+
+
+    .bar {
+        display: block;
+        /* margin-left:  1em; */
+        position: absolute;
+        right: 40px;
+        z-index: 2;
+
+    }
+    
+    nav img{
+        width: 25%;
+    }
+    #checkbtn:checked~.link {
+        display: block;
+        background-color: rgba(255, 255, 255, 0.036);
+        backdrop-filter: blur(50px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top: 100px;
+        padding-right: 590px;
+        width: 80em;
+        text-align: center;
+        z-index: 2;
+    }
+
+    .link li {
+        padding: 5px;
+        font-size: 29px;
+        font-weight: 600;
+        z-index: 2;
+
+    }
+
+    .intro {
+        padding-top: 95px;
+        z-index: 2;
+
+    }
+
+    .part1 button {
+        width: 300px;
+        height: 75px;
+        font-size: 45px;
+    }
+    /* end nav bar  */
+
+
+    .food1 {
+        width: 50%;
+        filter: blur(7px);
+    }
+
+    .food2 {
+        filter: blur(7px);
+
+    }
+
+    .sy {
+        filter: blur(3px);
+        top: 0px;
+        right: -3px;
+    }
+
+    .sb {
+        filter: blur(3px);
+        bottom: -8px;
+
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 24%;
+        filter: blur(3px);
+
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        filter: blur(3px);
+
+    }
+
+    .main-txt {
+        padding: 0% 1%;
+        margin: 0% 0% 0% 0%;    
+    }
+    .main-txt h1{
+        font-size: 40px;
+    }
+    .main-txt p{
+        font-size: 14px;
+    }
+    .main-txt button {
+        width: 180px;
+        height: 40px;
+        margin: 3% 0% 0% 0%;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        line-height: 20px;
+        font-weight: 300;
+    }
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.part2-txt {
+    width: 100%;
+    HEIGHT: 6%;
+    padding: 0% 0%;
+    margin: 14% 0% -2% 0%;
+}
+.part2-txt h1{
+    font-size: 40px;
+}
+.part2-txt p{
+    font-size: 17px;
+    padding: 0% 10%;
+}
+
+.part2-post-parent {
+    width: 100%;
+    height: 29%;
+    padding: 4% 0%;
+    margin: 11% 0% 0% 0%;
+    gap: 60%;
+    flex-wrap: wrap;
+}
+
+.part2-post {
+    width: 25%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px #00000059;
+}
+
+.post-up {
+    width: 100%;
+    height: 70%;
+}
+
+.post-up img {
+    width: 100%;
+    /* padding: -10px 0px 0px 0px; */
+}
+
+.post2-down {
+    width: 100%;
+    height: 30%;
+    padding: 7% 0% 0% 0%;
+}
+
+.post2-down h4 {
+    font-size: 16px;
+
+}
+
+.post2-down h5 {
+    font-size: 14px;
+}
+
+
+
+.t-c {
+    width: 5%;
+    position: absolute;
+    top: 83%;
+    left: 12%;
+    z-index: 1;
+}
+
+.t-p {
+    width: 5%;
+    position: absolute;
+    top: 12%;
+    right: 30%;
+    z-index: 1;
+}
+
+.t-purple {
+    width: 5%;
+    position: absolute;
+    top: 30%;
+    right: 12%;
+    z-index: 1;
+}
+
+.t-yallow {
+    width: 5%;
+    position: absolute;
+    top: 33%;
+    left: 18%;
+    z-index: 1;
+}
+}
+
+
+
+
+
+/* // X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {
+    .part1 {
+        width: 100%;
+        /* height: 103em; */
+        /* background-position-x: center; */
+        overflow: hidden;
+    }
+
+    .link {
+        display: none;
+    }
+
+
+    .bar {
+        display: block;
+        /* margin-left:  1em; */
+        position: absolute;
+        right: 80px;
+        z-index: 2;
+
+    }
+    
+
+    #checkbtn:checked~.link {
+        display: block;
+        background-color: rgba(255, 255, 255, 0.036);
+        backdrop-filter: blur(50px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top: 100px;
+        padding-right: 590px;
+        width: 80em;
+        text-align: center;
+        z-index: 2;
+    }
+
+    .link li {
+        padding: 5px;
+        font-size: 29px;
+        font-weight: 600;
+        z-index: 2;
+
+    }
+    
+
+    .intro {
+        padding-top: 95px;
+        z-index: 2;
+
+    }
+
+    .part1 button {
+        width: 300px;
+        height: 75px;
+        font-size: 45px;
+    }
+    /* end nav bar  */
+
+
+    .food1 {
+        filter: blur(7px);
+    }
+
+    .food2 {
+        filter: blur(7px);
+
+    }
+
+    .sy {
+        filter: blur(3px);
+        
+    }
+
+    .sb {
+        filter: blur(3px);
+
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 24%;
+        filter: blur(3px);
+
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        filter: blur(3px);
+
+    }
+
+    .main-txt {
+        padding: 0% 0%;
+        margin: 0% 0% 0% -2%;    
+    }
+    .main-txt h1{
+        font-size: 40px;
+    }
+    .main-txt p{
+        font-size: 14px;
+    }
+    .main-txt button {
+        width: 180px;
+        height: 40px;
+        margin: 3% 0% 0% 0%;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        line-height: 20px;
+        font-weight: 300;
+    }
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+}
+
+.part2-txt {
+    width: 100%;
+    HEIGHT: 6%;
+    padding: 0% 0%;
+    margin: 14% 0% -2% 0%;
+}
+.part2-txt h1{
+    font-size: 40px;
+}
+.part2-txt p{
+    font-size: 17px;
+    padding: 0% 10%;
+}
+
+.part2-post-parent {
+    width: 100%;
+    height: 24%;
+    padding: 4% 0%;
+    margin: 22% 0% 0% 0%;
+    gap: 17%;
+    flex-wrap: wrap;
+}
+
+.part2-post {
+    width: 25%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px #00000059;
+}
+
+.post-up {
+    width: 100%;
+    height: 70%;
+}
+
+.post-up img {
+    width: 100%;
+    /* padding: -10px 0px 0px 0px; */
+}
+
+.post2-down {
+    width: 100%;
+    height: 30%;
+    padding: 7% 0% 0% 0%;
+}
+
+.post2-down h4 {
+    font-size: 16px;
+
+}
+
+.post2-down h5 {
+    font-size: 14px;
+}
+
+
+
+.t-c {
+    width: 10%;
+    position: absolute;
+    top: 64%;
+    left: 12%;
+    z-index: 1;
+}
+
+.t-p {
+    width: 10%;
+    position: absolute;
+    top: 27%;
+    right: 35%;
+    z-index: 1;
+}
+
+.t-purple {
+    width: 10%;
+    position: absolute;
+    top: 56%;
+    right: 9%;
+    z-index: 1;
+}
+
+.t-yallow {
+    width: 10%;
+    position: absolute;
+    top: 22%;
+    left: 18%;
+    z-index: 1;
+}
+}
+
+

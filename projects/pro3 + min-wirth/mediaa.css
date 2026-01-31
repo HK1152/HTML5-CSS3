@@ -1,0 +1,936 @@
+/* // Small devices (phones, 350px and up) */
+@media (min-width: 350px) {
+    .part1 {
+        width: 93em;
+        height: 217em;
+        background-position-x: center;
+    }
+
+    .link {
+        display: none;
+    }
+
+    .bar {
+        display: block;
+        margin-left: 45em;
+    }
+
+    #checkbtn:checked~.link {
+        display: block;
+        background-color: rgba(12, 2, 18, 0.551);
+        backdrop-filter: blur(5px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top: 152px;
+        width: 56em;
+        text-align: center;
+    }
+
+    .link li {
+        padding: 10px;
+        font-size: 60px;
+
+        font-weight: 600;
+    }
+
+    .intro {
+        padding-top: 450px;
+    }
+
+    .part1 button {
+        width: 552px;
+        height: 113px;
+        font-size: 66px;
+        margin: 64px 0px 0px 0px;
+    }
+
+    nav img {
+        width: 444px;
+        padding-left: 0px;
+    }
+
+    .intro h1 {
+        font-size: 190px;
+
+    }
+
+    .intro {
+        width: 68%;
+        height: 99%;
+        position: relative;
+        left: 115px;
+        top: 130px;
+
+    }
+
+    .part2 {
+        width: 93em;
+
+        height: 468vh;
+    }
+
+    .part2>h1 {
+        font-size: 140px;
+        line-height: 0.8;
+    }
+
+    .part2>p {
+        font-size: 50px;
+        padding: 53px 0;
+    }
+
+    .fav {
+        width: 1400px;
+        display: flex;
+        gap: 180px;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fav-in {
+        width: 45em;
+        height: 60em;
+        padding: 0 0 0 0;
+        /* border: 1px solid black; */
+    }
+
+    .fav-in>img {
+        width: 100%;
+    }
+
+    .fav-in>h1 {
+        font-size: 67px;
+        color: rgb(0 0 0);
+        font-weight: 800;
+        padding: 21px 0 0 3px;
+    }
+
+    .fav-in>p {
+        padding: 19px 0;
+        font-size: 40px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        text-align: center;
+    }
+
+    .part3 {
+        width: 93em;
+
+        height: 197em;
+    }
+
+    .part3-img {
+        width: 83%;
+        /* height: 600px; */
+        display: flex;
+        margin: 200px 117px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .part3-img>img {
+        width: 67%;
+        height: 100%;
+        padding-right: 70px;
+    }
+
+    .part3-text>h1 {
+        font-size: 177px;
+        padding-bottom: 55px;
+    }
+
+    .part3-text>p {
+        font-size: 58px;
+        line-height: 1.2;
+        text-indent: 260px;
+        letter-spacing: 1.1px;
+    }
+
+    .shape {
+        width: 170px;
+    }
+
+    .shape4 {
+        width: 170px;
+        top: 723px;
+        right: 50px;
+    }
+
+    .shape3 {
+        width: 220px;
+        position: absolute;
+        top: -216px;
+        left: 88px;
+    }
+
+    .shape4 {
+        width: 170px;
+        top: 2900px;
+        right: 93px;
+    }
+
+    .part4 {
+        width: 93em;
+
+        height: 245em;
+    }
+
+    .part4>h1 {
+        font-size: 200px;
+        padding-top: 82px;
+    }
+
+    .part4-1 {
+        width: 1500px;
+        height: 600px;
+        display: flex;
+        text-align: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .part4-1-1>h1 {
+        width: 700px;
+        height: 700px;
+        font-size: 220px;
+        border: 36px solid;
+    }
+
+    .part4-1-1>p {
+        font-size: 74px;
+        line-height: 1;
+        padding: 30px 0 100px 0;
+    }
+
+    .part6-img {
+        width: 93em;
+
+        height: 50em;
+    }
+
+    .part6 {
+        width: 93em;
+
+        height: 50em;
+        background-size: cover;
+        background-image: url(img/part\ 6\ background.png);
+        color: white;
+    }
+
+    .footer {
+        width: 93em;
+
+        height: 128em;
+        padding: 1px 0px;
+    }
+
+    .footer-main {
+        width: 1350px;
+        height: 500px;
+        /* border: 1px solid white; */
+        margin: 160px 0;
+        display: flex;
+        gap: 159px;
+        align-items: center;
+        flex-wrap: nowrap;
+        flex-direction: column;
+    }
+
+    .footer-in {
+        width: 546px;
+        height: 499px;
+        /* border: 1px solid white; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .footer-in>h1 {
+        font-size: 58px;
+        line-height: 1;
+        padding: 0px 0px 0 0;
+    }
+
+    .footer-in>h6 {
+        font-size: 37px;
+        line-height: 1;
+        padding: 0 123px 0 0;
+    }
+
+    .footer-in>ul {
+        font-size: 32px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        line-height: 1.722;
+        text-align: left;
+        padding: 10px 0 0 0;
+    }
+
+    .footer-in {
+        width: 1400px;
+        height: 565px;
+        /* border: 1px solid white; */
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        flex-direction: column;
+        padding: 0 0 0 90px;
+    }
+
+    .footer-in>h1 {
+        font-size: 58px;
+        line-height: 1;
+        padding: 0px 0px 59px 0;
+    }
+
+    .footer-in3 p {
+        font-size: 58px;
+        line-height: 1.722;
+        padding-left: 10px;
+    }
+
+    .footer-in3 img {
+        visibility: hidden;
+    }
+
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .part1 {
+        width: 94em;
+        height: 134em;
+        background-position-x: center;
+    }
+
+    nav img {
+        width: 565px;
+        padding-left: 0px;
+    }
+
+    .bar {
+        display: block;
+        margin-left: 40em;
+    }
+
+    .intro h1 {
+        font-size: 138px;
+    }
+
+    .part1 button {
+        width: 480px;
+        height: 105px;
+        font-size: 41px;
+        margin: 64px 0px 0px 0px;
+    }
+
+    .part2 {
+        width: 94em;
+        height: 469vh;
+    }
+
+    .part3 {
+        width: 94em;
+        height: 197em;
+    }
+
+    .part4 {
+        width: 94em;
+        height: 245em;
+    }
+
+    .part6-img {
+        width: 94em;
+        height: 50em;
+    }
+
+    .part6 {
+        width: 94em;
+    }
+
+    .part6-img {
+        width: 94em;
+    }
+
+    .footer {
+        width: 94em;
+    }
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .part1 {
+        width: 100em;
+        height: 111em;
+        background-position-x: center;
+    }
+
+    nav img {
+        width: 565px;
+        padding-left: 0px;
+    }
+
+    .bar {
+        display: none;
+        margin-left: 60em;
+    }
+
+    .part1 ul {
+        gap: 40px;
+        padding-left: 0px;
+    }
+
+    .part1 li {
+        font-size: 19px;
+
+    }
+
+    .link {
+        display: flex;
+    }
+
+    .checkbox {
+        display: none;
+    }
+
+    .intro h1 {
+        font-size: 138px;
+    }
+
+    .intro {
+        width: 61%;
+        height: 99%;
+        position: relative;
+        left: 50px;
+        top: 0px;
+    }
+
+    nav {
+        width: 98em;
+        height: 200px;
+        /* border: 2px solid white; */
+        display: flex;
+        justify-content: flex-start;
+        overflow: hidden;
+
+    }
+
+    #checkbtn:checked~.link {
+        display: none;
+    }
+
+
+    nav ul {
+        display: flex;
+        gap: 40px;
+        padding: 0 800px;
+
+    }
+
+    .part1 button {
+        width: 480px;
+        height: 105px;
+        font-size: 41px;
+        margin: 64px 0px 0px 0px;
+    }
+
+    .part2 {
+        width: 100em;
+        height: 469vh;
+    }
+
+    .fav {
+        width: 100em;
+    }
+
+    .part3 {
+        width: 100em;
+        height: 197em;
+    }
+
+    .part3-img>img {
+        width: 67%;
+        height: 133%;
+        /* padding-right: 70px; */
+    }
+
+    .part4 {
+        width: 100em;
+        height: 220em;
+    }
+
+    .part4-1-1>h1 {
+        width: 600px;
+        height: 600px;
+        font-size: 185px;
+        border: 25px solid;
+    }
+
+    .part6-img {
+        width: 100em;
+        height: 50em;
+    }
+
+    .part6 {
+        width: 100em;
+    }
+
+    .part6 h1 {
+        font-size: 44px;
+        top: 300px;
+        padding: 0px 339px;
+    }
+
+    .part6-img {
+        width: 100em;
+    }
+
+    .footer {
+        width: 100em;
+    }
+
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .part3-text>p {
+        font-size: 51px;
+        line-height: 1;
+        text-indent: 236px;
+        letter-spacing: 1px;
+    }
+
+    .part3 {
+        width: 100em;
+        height: 167em;
+    }
+
+    .shape4 {
+        width: 170px;
+        top: 2463px;
+        right: 93px;
+    }
+}
+
+/* // X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    nav img {
+        width: 500px;
+        padding-left: 0px;
+    }
+
+    .part1 {
+        width: 100em;
+        height: 71em;
+        background-position-x: center;
+    }
+
+    .intro {
+        width: 61%;
+        height: 99%;
+        left: 46px;
+        padding-top: 260px;
+    }
+
+    .intro h1 {
+        font-size: 130px;
+
+    }
+
+    .part2>h1 {
+        font-size: 125px;
+        line-height: 1;
+    }
+
+    .part2>p {
+        font-size: 34px;
+        padding: 30px 0;
+    }
+
+    .fav-in>img {
+        width: 70%;
+    }
+
+    .fav-in>h1 {
+        font-size: 55px;
+        color: rgb(0 0 0);
+        font-weight: 800;
+        padding: 17px 0 0 3px;
+    }
+
+    .fav-in>p {
+        padding: 12px 0;
+        font-size: 28px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        text-align: center;
+    }
+
+    .fav-in {
+        width: 45em;
+        height: 47em;
+        padding: 0 0 0 0;
+    }
+
+    .fav {
+        width: 1600px;
+        display: flex;
+        gap: 50px;
+    }
+
+    .part2 {
+        width: 100em;
+        height: 233vh;
+    }
+
+    .part3-img>img {
+        width: 53%;
+        height: 133%;
+        /* padding-right: 70px; */
+    }
+
+    .part3-text>h1 {
+        font-size: 140px;
+        padding-bottom: 55px;
+    }
+
+    .part3-text>p {
+        font-size: 34px;
+        line-height: 1;
+        text-indent: 234px;
+        letter-spacing: 0px;
+    }
+
+    .part3 {
+        width: 100em;
+        height: 107em;
+    }
+
+    .shape4 {
+        width: 170px;
+        top: 1544px;
+        right: 93px;
+    }
+
+    .part4>h1 {
+        font-size: 148px;
+        padding-top: 67px;
+    }
+
+    .part4-1-1>h1 {
+        width: 500px;
+        height: 500px;
+        font-size: 154px;
+        border: 17px solid;
+    }
+
+    .part4-1-1>p {
+        font-size: 46px;
+        line-height: 1;
+        padding: 31px 0 136px 0;
+    }
+
+    .part4-1 {
+        width: 1600px;
+        height: 641px;
+    }
+
+    .part4 {
+        width: 100em;
+        height: 100em;
+    }
+
+    .footer {
+        width: 100em;
+        height: 77vh;
+        color: white;
+        padding: 1px 0px;
+        background-color: rgb(17, 17, 17);
+    }
+
+    .footer-main {
+        width: 1588px;
+        height: 540px;
+        /* border: 1px solid white; */
+        margin: 100px 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: row;
+    }
+
+    .footer-in {
+        width: 402px;
+        height: 499px;
+        /* border: 1px solid white; */
+        display: flex;
+        flex-direction: column;
+        padding: 0px 0 0 0px;
+    }
+
+    .footer-in>h1 {
+
+        font-size: 35px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        text-transform: uppercase;
+        line-height: 1.24;
+        padding-bottom: 35px;
+    }
+
+    .footer-in>h6 {
+        font-size: 16px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        line-height: 1.722;
+        text-align: left;
+    }
+
+    .footer-in>ul {
+        padding-left: 50px;
+    }
+
+    .footer-in>ul {
+        font-size: 16px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        line-height: 1.722;
+        text-align: left;
+    }
+
+    .footer-in3 {
+        display: flex;
+        padding: 0px 25px;
+    }
+
+    .footer-in3 img {
+        visibility: visible;
+        width: 30px;
+        height: 25px;
+        /* display: inline; */
+    }
+
+    .footer-in3 p {
+        font-size: 16px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        line-height: 1.722;
+        text-align: left;
+        padding-left: 10px;
+    }
+
+}
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    .part4-1-1>h1 {
+        width: 340px;
+        height: 340px;
+        font-size: 118px;
+        border: 10px solid;
+    }
+    .fav-in>img {
+        width: 45%;
+    }
+    .fav-in>h1 {
+        font-size: 40px;
+        color: rgb(0 0 0);
+        font-weight: 800;
+        padding: 15px 0 0 3px;
+    }
+    .fav-in>p {
+        padding: 11px 0;
+        font-size: 17px;
+    }
+    .fav-in {
+        width: 30em;
+        height: 40em;
+        padding: 0 0 0 0;
+    }
+    .part2 {
+        width: 100em;
+        height: 100vh;
+        overflow: hidden;
+    }
+    .part3-img>img {
+        width: 34%;
+        height: 100%;
+        /* padding-right: 70px; */
+    }
+    .part3-img {
+        width: 83%;
+        /* height: 600px; */
+        display: flex;
+        margin: 191px 70px;
+        align-items: center;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .part3-img>img {
+        width: 32%;
+        height: 69%;
+        padding-right: 69px;
+    }
+    .part3-text>h1 {
+        font-size: 100px;
+        padding-bottom: 55px;
+    }
+    .part3-text>p {
+        font-size: 30px;
+        line-height: 1;
+        text-indent: 234px;
+        letter-spacing: 0px;
+    }
+    .part3-text>p {
+        font-size: 27px;
+        line-height: 1;
+        text-indent: 234px;
+        letter-spacing: 0px;
+        padding: 0 265px 2px 0;
+    }
+    .part3 {
+        width: 100em;
+        overflow: hidden;
+        height: 63em;
+    }
+    .shape4 {
+        width: 170px;
+        top: 820px;
+        right: 93px;
+    }
+    .part4-1-1 {
+        width: 400px;
+        /* border: 1px solid; */
+        padding: 173px 0 0 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .part4 {
+        width: 100em;
+        height: 65em;
+    }
+    .part6 {
+        width: 100em;
+        height: 68em;
+    }
+    .part6-img {
+        width: 100em;
+        height: 68em;
+    }
+    .part6 h1 {
+        font-size: 44px;
+        top: 534px;
+        padding: 0px 339px;
+    }
+    .footer-main {
+        width: 1525px;
+        height: 523px;
+        /* border: 1px solid white; */
+        margin: 100px 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: row;
+    }
+    .footer-in>h6 {
+        font-size: 16px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        line-height: 1.722;
+        text-align: left;
+        padding: 0 0 0 0;
+    }
+    
+    .footer-in {
+        width: 402px;
+        height: 499px;
+        /* border: 1px solid white; */
+        display: flex;
+        flex-direction: column;
+        padding: 0px 0 0 17px;
+    }
+
+}
+
+@media (min-width: 1875px) {
+    .part1 {
+        width: 100%;
+        height: 100vh;
+        /* background-position-x: center; */
+    }
+    .part1 ul {
+        gap: 44px;
+        padding-left: 190px;
+    }
+    .intro {
+        width: 30%;
+        padding-top: 103px;
+    }
+    .intro h1 {
+        font-size: 100px;
+    }
+    .part1 button {
+        width: 341px;
+        height: 96px;
+        font-size: 41px;
+        margin: 46px 0px 0px 0px;
+    }
+    .part2 {
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+    }
+    .fav {
+        width: 100%;
+        display: flex;
+        gap: 152px;
+    }
+    .part3 {
+        width: 100%;
+        overflow: hidden;
+        height: 63em;
+    }
+    .part4 {
+        width: 100%;
+        height: 100vh;
+    }
+    .part4-1 {
+        width: 100%;
+        height: 669px;
+    }
+    .part6-img {
+        width: 100%;
+        height: 100vh;
+    }
+    .part6 {
+        width: 100%;
+        height: 100vh;
+    }
+    .part6 h1 {
+        font-size: 44px;
+        top: 400px;
+        padding: 0px 342px;
+    }
+    .footer {
+        width: 100%;
+        height: 77vh;
+    }
+    .footer-main {
+        width: 98%;
+        height: 523px;
+        /* border: 1px solid white; */
+        margin: 76px 0px;
+    }
+    .footer-in {
+        width: 402px;
+        height: 499px;
+        padding: 0px 0 0 25px;
+    }
+    
+}

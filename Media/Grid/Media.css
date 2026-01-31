@@ -1,0 +1,103 @@
+/* X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) { 
+   
+
+} 
+ /* Large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) { 
+   
+
+}
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 992px) { 
+   
+
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 768px) { 
+    .parent{
+        gap: 0px;
+    }
+    .logo img{
+        width: 300px;
+        /* height: 100px; */
+        margin-left: -50px;
+    }
+    #box-2{
+        grid-column: 1/4;
+        grid-row: 2/3;
+        background-color: black;
+    }
+
+    #box-3{
+        grid-column: 1/4;
+        grid-row: 3/4;
+        background-color: black;
+    }
+    #box-3 h1{
+        font-size: 110px;
+        margin: 10px 0px 0px 70px;
+    }
+    #box-4{
+        grid-column: 1/4;
+        grid-row: 4/5;
+        background-color: black;
+    }
+    #box-5{
+        grid-column: 1/4;
+        grid-row: 5/6;
+        background-color: black;
+    }
+    #box-6{
+        grid-column: 1/4;
+        grid-row: 6/7;
+        background-color: black;
+    }
+ }
+
+
+/* X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {  .parent{
+    gap: 0px;
+}
+.logo img{
+    width: 300px;
+    /* height: 100px; */
+    margin-left: -50px;
+}
+#box-2{
+    grid-column: 1/4;
+    grid-row: 2/3;
+    background-color: black;
+}
+
+#box-3{
+    grid-column: 1/4;
+    grid-row: 3/4;
+    background-color: black;
+}
+#box-3 h1{
+    font-size: 52px;
+    margin: 10px 0px 0px 70px;
+}
+#box-4{
+    grid-column: 1/4;
+    grid-row: 4/5;
+    background-color: black;
+}
+#box-5{
+    grid-column: 1/4;
+    grid-row: 5/6;
+    background-color: black;
+}
+#box-5 p{
+    font-size: 15px;
+    font-weight: 500;
+}
+#box-6{
+    grid-column: 1/4;
+    grid-row: 6/7;
+    background-color: black;
+}
+}

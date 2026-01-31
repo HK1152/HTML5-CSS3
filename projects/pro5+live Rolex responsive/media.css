@@ -1,0 +1,239 @@
+@media only screen {
+    nav {
+        width: 100vw;
+        height: 14vh;
+        background-image: linear-gradient(to right, #0b3e27, #197149) !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    .scroll-container {
+        background-color: transparent;
+        overflow: auto;
+        white-space: nowrap;
+        padding: 15px;
+        display: flex;
+        width: 70%;
+        height: 50%;
+        scrollbar-width: none;
+    }
+
+    .part1-ul {
+        width: 50%;
+    }
+
+    .scroll-container img {
+        padding: 74px 10px;
+        width: 50%;
+        height: 50%;
+    }
+
+    .navbar-hamburger-part1 a {
+        font-size: 22px;
+    }
+
+
+
+    .rolex-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+        gap: 30px;
+        width: 95%;
+    }
+
+
+
+    .footer-logo {
+        margin-bottom: 20px;
+    }
+
+    .footer-columns {
+        display: flex;
+        flex-direction: row;
+        gap: 0;
+        width: 77vh;
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .scroll-container {
+        display: none;
+    }
+
+    .part1-ul {
+        width: 100%;
+    }
+
+
+    .navbar-hamburger-part1 a {
+        font-size: 23px;
+    }
+
+    .header-text {
+        display: none;
+    }
+
+    .logo {
+        width: 70%;
+    }
+
+    .part1 .text {
+
+        position: absolute;
+        top: 29%;
+        left: 31%;
+    }
+
+
+    .main .text p {
+        font-size: 23px;
+        font-weight: 200;
+
+    }
+
+    .main .text h1 {
+        font-size: 35px;
+        font-weight: 800;
+
+    }
+
+    .slider-text {
+
+        margin: 0 0 0 69px;
+        padding: 0px 0 19px 0;
+    }
+
+    .slider-text h1 {
+        font-size: 35px;
+    }
+
+    .slider-text p {
+        font-size: 15px;
+        margin: 0;
+    }
+
+    .slider-text a {
+        font-size: 14px;
+    }
+
+    .column {
+        min-width: 33%;
+    }
+
+     .rolex-footer {
+        padding: 20px;
+        overflow-x: hidden;
+    }
+
+
+    .footer-columns {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 71vh;
+        flex-wrap: wrap;
+    }
+
+    .column h3 {
+        font-size: 30px;
+    }
+
+    .column ul li a {
+        font-size: 21px;
+    }
+
+  
+}
+
+@media (max-wirth: 1179px) {}
+
+@media (min-width: 1000px) {
+    .scroll-container {
+
+        padding: 15px;
+        display: flex;
+        width: 70%;
+        height: 50%;
+        scrollbar-width: none;
+    }
+
+    .part1-ul {
+        width: 50%;
+    }
+
+    .scroll-container img {
+        padding: 10px;
+        max-width: 50%;
+        height: 50%;
+        z-index: 5;
+    }
+
+    .navbar-hamburger-part1 a {
+        font-size: 1.75rem;
+    }
+
+
+}
+
+
+@media (max-width: 500px) {
+    .logo {
+        width: 70%;
+    }
+
+    .logo img {
+        width: 30%;
+    }
+
+    .part1 .text {
+
+        position: absolute;
+        top: 20%;
+        left: 27%;
+    }
+
+
+    .main .text p {
+        font-size: 18px;
+        font-weight: 200;
+
+    }
+
+    .main .text h1 {
+        font-size: 20px;
+        font-weight: 800;
+
+    }
+
+
+
+
+    .part2 .p2-Parent .Right p {
+
+        font-size: 15px
+    }
+
+    .p2-Parent h2 {
+
+        font-size: 25px
+    }
+
+    .p2-Parent a {
+
+        font-size: 18px
+    }
+    .p2-Parent {
+    width: auto;
+    height: 30vh;
+    display: flex
+;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+}

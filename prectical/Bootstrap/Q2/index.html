@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<style>
+    body {
+        background-color: #171717;
+    }
+
+    p {
+        font-size: 1.5rem;
+        font-weight: 500;
+    }
+
+  
+
+    .accordion-item {
+        background-color: black;
+        color: white;
+        border: 1px solid rgb(0, 0, 0);
+
+    }
+
+    .accordion-button {
+        background-color: black;
+        color: white;
+        border: none;
+    }
+
+    .accordion-button:hover {
+        background-color: rgb(45, 45, 45);
+        color: white;
+    }
+
+
+    .accordion-button:not(.collapsed) {
+        background-color: rgb(25, 25, 25);
+        color: white;
+        border-radius: 10px;
+    }
+
+    .accordion-body {
+        background-color: rgb(25, 25, 25);
+        color: white;
+        border-radius: 20px;
+    }
+
+    .accordion-button::after {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%23ffffff' d='M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z'/%3E%3C/svg%3E");
+        transform: none !important;
+    }
+
+    .accordion-button:not(.collapsed)::after {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23ffffff' d='M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z'/%3E%3C/svg%3E");
+    }
+</style>
+
+<body class="container colorss">
+    <div class="accordion accordion-flush mt-5 border-0" id="accordionFlushExample">
+        <div class="accordion-item border-0">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed text-uppercase " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                    best emotional movie name
+                </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                    <p>Sita Ramam </p>(transl. Sita and Ram) is a 2022 Indian Telugu-language period
+                    romantic drama film directed by Hanu Raghavapudi. Produced by C. Aswani Dutt, under Vyjayanthi
+                    Movies and Swapna Cinema, it starred Dulquer Salmaan and Mrunal Thakur in the titular roles,
+                    alongside Rashmika Mandanna.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed text-uppercase " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                    brother movie name
+                </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse text-capitalize"
+                data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                    <p>Salaar: Part 1 – Ceasefire</p>Salaar: Part 1 – Ceasefire is a 2023 Indian Telugu-language epic
+                    action
+                    drama film directed by Prashanth Neel and produced by Vijay Kiragandur under Hombale Films. The film
+                    stars Prabhas in the titular role, alongside an ensemble cast of Prithviraj Sukumaran, Shruti
+                    Haasan, Jagapathi Babu, Bobby Simha and Sriya Reddy. In the fictional dystopian city-state of
+                    Khansaar, where monarchy still exists, the film follows the friendship between Deva (Prabhas), the
+                    exiled prince of Khansaar, and Varadha (Prithviraj Sukumaran), the current prince of Khansaar. When
+                    a coup d'état is planned by his father's ministers and his relatives, Varadha enlists Deva's help to
+                    become Khansaar's undisputed ruler.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed text-uppercase    " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                    Love story movie name
+                </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                    <p>Hi Nanna</p> is a 2023 Indian Telugu-language romantic drama film directed by
+                    Shouryuv, in his directoral debut, and produced by Vyra Entertainments. The film stars Nani and
+                    Mrunal Thakur in lead roles.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

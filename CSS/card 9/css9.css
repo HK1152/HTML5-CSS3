@@ -1,0 +1,240 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main{
+    width: 100vw;
+    height: 100vh;
+    /* border: 1px solid black; */
+    margin: 100px 00px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    row-gap: 20px;
+}
+.box{
+    width: 350px;
+    height: 600px;
+    
+}
+.boxin{
+    width: 350px;
+    height: 500px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px 0px rgba(0, 0, 0, 0.535);
+    margin-bottom: 20px;
+
+}
+
+.like{
+    width: 100%;
+    height: 350px;
+    border-radius: 14px;
+    background-image: url(img/watch\ 5.jpg);
+    display: flex;
+    justify-content: space-between;
+    background-size: cover;
+
+}
+#like-2{
+    background-image: url(img/post\ 1.jpg);
+}
+#like-3{
+    background-image: url(img/shoes54.png);
+}#like-4{
+    background-image: url(img/coffee.jpg);
+}
+
+.par{
+    width: 40px;
+    height: 22px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    padding-top: 2px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 5px;
+    left: 5px;
+}
+.like i{
+    width: 22px;
+    height: 22px;
+    background-color: rgb(255, 255, 255);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 5px;
+    right: 5px;
+}
+
+
+/* text  */
+.text{
+    width: 100%;
+    height: 175px;
+    /* border: 1px solid black; */
+}
+
+.det{
+        width: 100%;
+        height: 50px;
+        display: flex;
+        border-bottom-right-radius: 15px;
+        border-bottom-left-radius: 15px;
+        align-items: center;
+        justify-content: space-around;
+        /* gap: 150px; */
+    }
+.det-left{
+    width: 50%;
+    margin-left: 10px;
+}
+.det-right{
+    width: 50%;
+    margin-right: 10px;
+    display: flex;
+    width: 50%;
+    margin-left: 10px;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.det-right h3{
+    color: red;
+}
+.det-right p{
+    font-size: 10px;
+}
+.size{
+    width: 100%;
+    height: 60px;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 150px;
+}
+.size-left{
+        width: 50%;
+         display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;  
+}
+.size-right{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    /* border: 1px solid black; */
+
+}
+.size-left-1{
+    width: 21px;
+    height: 21px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.size-right-1{
+    width: 21px;
+    height: 21px;
+    border: 1px solid grey;
+    color: gray;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+.buy{
+        display: flex;
+        border-bottom-right-radius: 15px;
+        border-bottom-left-radius: 15px;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 5px;
+}
+
+.buy-left{
+    margin-left: 10px;
+}
+.buy-right{
+    margin-right: 10px;
+    color: rgb(123, 22, 91);
+}
+
+/* off */
+.off{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px 0px rgba(0, 0, 0, 0.535);
+}
+.off-left{
+    width: 70%;
+    text-align: center;
+}
+.off-left h1{
+    color: red;
+}
+.off-right{
+    width: 31%;
+    height: 100%;
+    text-align: center;
+    background-color: rgb(123, 22, 91);
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+/* box-1  */
+#box1-1{
+    border-color: yellow;
+}
+#box1-2{
+    border-color: rgb(255, 68, 0);
+}#box1-3{
+    border-color: rgb(0, 200, 255);
+}
+
+/* box 2 */
+
+#box2-1{
+    border-color: rgb(243, 43, 206);
+}
+#box2-2{
+    border-color: rgb(64, 0, 255);
+}#box2-3{
+    border-color: rgb(0, 200, 255);
+}
+/* box 3 */
+
+#box3-1{
+    border-color: rgb(43, 243, 43);
+}
+#box3-2{
+    border-color: rgb(255, 0, 0);
+}#box3-3{
+    border-color: rgb(13, 255, 0);
+
+}/* box 4 */
+
+#box4-1{
+    border-color: rgb(243, 43, 206);
+}
+#box4-2{
+    border-color: rgb(64, 0, 255);
+}#box4-3{
+    border-color: rgb(255, 123, 0);
+}

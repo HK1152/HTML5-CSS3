@@ -1,0 +1,963 @@
+/* // X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) {
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 100vh;
+
+    }
+
+    .part3-left {
+        width: 50%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 70%;
+    }
+
+    .part3-right {
+        width: 50%;
+        height: 100%;
+        padding: 0% 15% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 50px;
+        font-weight: 700;
+
+    }
+
+    .part3-right p {
+        font-size: 17px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 192px;
+        height: 56px;
+        margin: 2% 0% 0% 0%;
+        font-size: 17px;
+    }
+
+    .part3-right .t-purple {
+        width: 8%;
+        top: 73%;
+        right: 24%;
+    }
+
+    /* ######################################################
+####################Footer############################
+###################################################### */
+
+    .footer {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .f1 {
+        width: 20%;
+        margin: 0% 0% 0% 5%;
+    }
+
+    .f1 h1 {
+        font-size: 25px;
+        line-height: 25px;
+        padding: 0% 0% 10% 0%;
+    }
+
+    .f1 p {
+        font-size: 18px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 0% 0% 2% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        line-height: 30px;
+        padding: 16% 0% 16% 40%;
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 20%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+}
+
+
+/* // Large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) {
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+
+
+    .part3-right {
+        padding: 0% 12% 0% 0%;
+    }
+
+    .part3-right p {
+        font-size: 17px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 192px;
+        height: 56px;
+        margin: 2% 0% 0% 0%;
+        font-size: 17px;
+    }
+
+    .part3-right .t-purple {
+        width: 8%;
+        top: 73%;
+        right: 24%;
+    }
+
+    /* ######################################################
+####################Footer############################
+###################################################### */
+
+    .footer {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .f1 {
+        width: 20%;
+        margin: 0% 0% 0% 5%;
+    }
+
+    .f1 h1 {
+        font-size: 25px;
+        line-height: 25px;
+        padding: 0% 0% 10% 0%;
+    }
+
+    .f1 p {
+        font-size: 18px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 0% 0% 2% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        padding: 16% 0% 16% 40%;
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 20%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+
+}
+
+/* // Medium devices (tablets, less than 992px) */
+@media (max-width: 992px) {
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 100vh;
+
+    }
+
+    .part3-left {
+        width: 50%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 70%;
+    }
+
+    .part3-right {
+        width: 50%;
+        height: 100%;
+        padding: 0% 10% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 43px;
+        font-weight: 700;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 192px;
+        height: 56px;
+        margin: 2% 0% 0% 0%;
+        font-size: 17px;
+    }
+
+    .part3-right .t-purple {
+        width: 10%;
+        top: 73%;
+        right: 24%;
+    }
+
+    .footer {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .f1 {
+        width: 20%;
+        margin: 0% 0% 0% 5%;
+    }
+
+    .f1 h1 {
+        font-size: 25px;
+        line-height: 25px;
+        padding: 0% 0% 10% 0%;
+    }
+
+    .f1 p {
+        font-size: 18px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 0% 0% 2% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        padding: 16% 0% 16% 40%;
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 30%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+
+
+}
+
+/* // Small devices (landscape phones, less than 768px) */
+@media (max-width: 766px) {
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 60vh;
+
+    }
+
+    .part3-left {
+        width: 45%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 80%;
+    }
+
+    .part3-right {
+        width: 55%;
+        height: 100%;
+        padding: 0% 5% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 40px;
+        font-weight: 800;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 150px;
+        height: 40px;
+        margin: 2% 0% 0% 0%;
+        font-size: 14px;
+    }
+
+    .part3-right .t-purple {
+        width: 8%;
+        top: 73%;
+        right: 24%;
+    }
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 100vh;
+
+    }
+
+    .part3-left {
+        width: 50%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 70%;
+    }
+
+    .part3-right {
+        width: 50%;
+        height: 100%;
+        padding: 0% 10% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 43px;
+        font-weight: 700;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 192px;
+        height: 56px;
+        margin: 2% 0% 0% 0%;
+        font-size: 17px;
+    }
+
+    .part3-right .t-purple {
+        width: 10%;
+        top: 73%;
+        right: 24%;
+    }
+
+    .footer {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .f1 {
+        width: 30%;
+        margin: 0% 0% 0% 2%;
+    }
+
+    .f1 h1 {
+        font-size: 25px;
+        line-height: 25px;
+        padding: 0% 0% 10% 0%;
+    }
+
+    .f1 p {
+        font-size: 16px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 2% 19% 6% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        padding: 16% 0% 16% 40%;
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 30%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+
+}
+
+
+/* // X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 60vh;
+
+    }
+
+    .part3-left {
+        width: 40%;
+        height: 100%;
+    }
+
+    /* .part3-left img {
+        width: 100%;
+    } */
+
+    .part3-right {
+        width: 60%;
+        height: 100%;
+        padding: 0% 0% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 35px;
+        font-weight: 800;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 130px;
+        height: 45px;
+        margin: 2% 0% 0% 0%;
+        font-size: 13px;
+    }
+
+    .part3-right .t-purple {
+        width: 12%;
+        top: 73%;
+        right: 24%;
+    }
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 100vh;
+
+    }
+
+    .part3-left {
+        width: 50%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 70%;
+    }
+
+    .part3-right {
+        width: 50%;
+        height: 100%;
+        padding: 0% 10% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 43px;
+        font-weight: 700;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 192px;
+        height: 56px;
+        margin: 2% 0% 0% 0%;
+        font-size: 17px;
+    }
+
+    .part3-right .t-purple {
+        width: 10%;
+        top: 73%;
+        right: 24%;
+    }
+
+    .footer {
+        width: 100%;
+        height: 47vh;
+        flex-wrap: wrap;
+    }
+
+    .f1 {
+        width: 100%;
+        margin: 0% 0% 0% 5%;
+    }
+
+    .f1 h1 {
+        font-size: 40px;
+        line-height: 25px;
+        padding: 5% 0% 5% 0%;
+    }
+
+    .f1 p {
+        font-size: 18px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 0% 0% 2% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        padding: 16% 0% 16% 30%;
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 40%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+
+    .f5 i {
+        margin: 0% 5% 0% 0%;
+    }
+}
+
+
+
+@media (max-width: 350px) {
+    .part1 {
+        width: 100%;
+        height: 110vh;
+        overflow: hidden;
+    }
+
+    .link {
+        display: none;
+    }
+    nav img {
+        width: 50%;
+    }
+    nav {
+        width: 100%;
+        height: 12%;
+    }
+
+    .bar {
+        display: block;
+        position: absolute;
+        right: 80px;
+        z-index: 2;
+
+    }
+
+
+    #checkbtn:checked~.link {
+        /* width: 50%;     */
+        display: block;
+        background-color: rgb(255 255 255 / 0%);
+        backdrop-filter: blur(50px);
+        color: rgb(0 0 0);
+        position: absolute;
+        top: 90px;
+        padding-right: 910px;
+    }
+
+    .link li {
+        padding: 5px;
+        font-size: 29px;
+        font-weight: 600;
+        z-index: 2;
+
+    }
+
+
+    .intro {
+        padding-top: 95px;
+        z-index: 2;
+
+    }
+
+    .part1 button {
+        width: 300px;
+        height: 75px;
+        font-size: 45px;
+    }
+
+    /* end nav bar  */
+
+
+    .food1 {
+        filter: blur(7px);
+    }
+
+    .food2 {
+        filter: blur(7px);
+
+    }
+
+    .sy {
+        filter: blur(3px);
+
+    }
+
+    .sb {
+        filter: blur(3px);
+
+    }
+
+    .purple {
+        position: absolute;
+        top: 13%;
+        right: 24%;
+        filter: blur(3px);
+
+    }
+
+    .cyan {
+        position: absolute;
+        bottom: 20%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-yallow {
+        position: absolute;
+        top: 16%;
+        left: 12%;
+        filter: blur(3px);
+
+    }
+
+    .main-img .t-purple {
+        position: absolute;
+        top: 40%;
+        right: 17%;
+        filter: blur(3px);
+
+    }
+
+    .main-txt {
+        padding: 0% 0%;
+        margin: 0% 0% 0% -2%;
+    }
+
+    .main-txt h1 {
+        font-size: 30px;
+    }
+
+    .main-txt p {
+        font-size: 12px;
+        color: rgb(44, 41, 41);
+    }
+
+    .main-txt button {
+        width: 180px;
+        height: 40px;
+        margin: 3% 0% 0% 0%;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        line-height: 20px;
+        font-weight: 300;
+    }
+
+    /* **********************************************************
+**************************part 2**************************
+********************************************************** */
+    .part2 {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .part2-txt {
+        width: 100%;
+        HEIGHT: 6%;
+        padding: 0% 0%;
+        margin: 14% 0% -2% 0%;
+    }
+
+    .part2-txt h1 {
+        font-size: 40px;
+    }
+
+    .part2-txt p {
+        font-size: 17px;
+        padding: 0% 10%;
+    }
+
+    .part2-post-parent {
+        width: 100%;
+        height: 15%;
+        padding: 5% 0%;
+        margin: 24% 0% 0% 0%;
+        gap: 51%;
+        flex-wrap: wrap;
+    }
+
+    .part2-post {
+        width: 60%;
+        height: 194%;
+        box-shadow: 0px 0px 7px 0px #00000059;
+    }
+
+    .post-up {
+        width: 100%;
+        height: 70%;
+    }
+
+    .post-up img {
+        width: 100%;
+        /* padding: -10px 0px 0px 0px; */
+    }
+
+    .post2-down {
+        width: 100%;
+        height: 30%;
+        padding: 7% 0% 0% 0%;
+    }
+
+    .post2-down h4 {
+        font-size: 16px;
+
+    }
+
+    .post2-down h5 {
+        font-size: 14px;
+    }
+
+
+
+    .t-c {
+        width: 10%;
+        position: absolute;
+        top: 64%;
+        left: 12%;
+        z-index: 1;
+    }
+
+    .t-p {
+        width: 10%;
+        position: absolute;
+        top: 27%;
+        right: 35%;
+        z-index: 1;
+    }
+
+    .t-purple {
+        width: 10%;
+        position: absolute;
+        top: 56%;
+        right: 9%;
+        z-index: 1;
+    }
+
+    .t-yallow {
+        width: 10%;
+        position: absolute;
+        top: 22%;
+        left: 18%;
+        z-index: 1;
+    }
+
+    /* ###########################################################
+#####################part 3################################
+########################################################### */
+    .part3 {
+        width: 100%;
+        height: 90vh;
+
+    }
+
+    .part3-left {
+        width: 40%;
+        height: 100%;
+    }
+
+    .part3-left img {
+        width: 500px;
+        padding: -14px -12px 0px -33px;
+        margin: -107px 0px 0px -236px;
+    }
+
+    .part3-right {
+        width: 60%;
+        height: 100%;
+        padding: 0% 0% 0% 0%;
+    }
+
+    .part3-right h1 {
+        font-size: 35px;
+        font-weight: 800;
+
+    }
+
+    .part3-right p {
+        font-size: 14px;
+        margin: 5% 0% 5% 0%;
+    }
+
+    .part3-right button {
+        width: 130px;
+        height: 45px;
+        margin: 2% 0% 0% 0%;
+        font-size: 13px;
+    }
+
+    .part3-right .t-purple {
+        width: 12%;
+        top: 73%;
+        right: 24%;
+    }
+
+
+    /* /* ###################################################### */
+
+    .footer {
+        width: 105%;
+        height: 47vh;
+        flex-wrap: wrap;
+    }
+
+    .f1 {
+        width: 100%;
+        margin: 0% 0% 0% 5%;
+    }
+
+    .f1 h1 {
+        font-size: 35px;
+        line-height: 23px;
+        padding: 5% 0% 5% 0%;
+    }
+
+    .f1 p {
+        font-size: 18px;
+        letter-spacing: 0px;
+        line-height: 25px;
+        padding: 0% 0% 2% 0%;
+    }
+
+    .f2 ul,
+    .f3 ul,
+    .f4 ul {
+        font-size: 15px;
+        padding: 16% 0% 16% 20%
+    }
+
+    .f2,
+    .f3,
+    .f4 {
+        width: 20%;
+        margin: 0% 0% 0% 0%;
+    }
+
+    .f5 {
+        width: 34%;
+        margin: 0% 0% 0% 3%;
+    }
+
+    .f5 img {
+        width: 100%;
+        margin: 0% 0% -10% -30%;
+    }
+
+    .f5-i {
+        width: 100%;
+        height: auto;
+        margin: 5% 0% 0% 10%;
+    }
+
+    .f5 i {
+        margin: 0% 5% 0% 0%;
+    }
+   }

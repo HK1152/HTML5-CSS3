@@ -1,0 +1,635 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aleo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+/* **********************************************************
+**************************part 1**************************
+********************************************************** */
+.part1 {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-image: url(img/first\ burgers\ bg.png);
+}
+
+#checkbtn {
+    display: none;
+}
+
+.bar {
+    display: none;
+}
+
+/* nav bar  */
+nav {
+    width: 100%;
+    height: 200px;
+    /* border: 2px solid white; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+nav img {
+    width: 550px;
+    padding-left: 100px;
+
+}
+nav img:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition-duration: 3s;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    padding: 0 600px;
+
+}
+
+nav ul li {
+    color: white;
+    list-style-type: none;
+    font-size: 20px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    /* line-height: 1.699; */
+    text-align: center;
+
+}
+
+/* end nav bar  */
+.intro {
+    width: 40%;
+    height: 100%;
+    position: relative;
+    left: 250px;
+    top: 100px;
+}
+
+.intro h1 {
+    font-size: 135px;
+    font-family: "Aleo";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+.intro button {
+    background-color: rgb(27, 110, 199);
+    width: 202px;
+    height: 50px;
+    font-size: 20px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    border-radius: 50px;
+    border: none;
+    transition: 0.5s ease;
+}
+button:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(27, 110, 199);
+    cursor: pointer;        
+
+}
+
+
+/* **********************************************************
+**************************part 2**************************
+********************************************************** */
+.part2 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 126, 88);
+    position: relative;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.part2>h1 {
+    font-size: 80px;
+    font-family: "Aleo";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.part2>p {
+    font-size: 25px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 15px;
+}
+
+.fav {
+    background-color: rgb(255, 126, 88);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    /* gap: 5px; */
+}
+
+.fav-in {
+    width: 500px;
+    height: 400px;
+    padding-top: 100px;
+    /* border: 1px solid black; */
+}
+
+.fav-in>img {
+    width: 40%;
+}
+.fav-in>img:hover {
+    cursor: pointer;
+    transform: scale(0.9);
+    transition-duration: 3s;
+}
+.fav-in>h1 {
+    font-size: 24px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.fav-in>p {
+    padding: 0px 60px;
+    font-size: 14px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+/* **********************************************************
+**************************part 3****************************
+********************************************************** */
+.part3 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 220, 220);
+    position: relative;
+    overflow: hidden;
+}
+
+/* shape position */
+.shape {
+    position: absolute;
+    top: 24px;
+    left: 73px;
+
+
+}
+
+.shape2 {
+    position: absolute;
+    top: 35px;
+    right: -100px;
+    overflow: hidden;
+
+}
+
+/* shape3 - calss.part4  */
+.shape3 {
+    position: absolute;
+    top: -145px;
+    left: 88px;
+
+}
+
+.shape4 {
+    position: absolute;
+    /* width: 170px; */
+    top: 2900px;
+    right: 93px;
+}
+
+/* main box  */
+.part3-img {
+    width: 1450px;
+    height: 600px;
+    /* border: 1px solid; */
+    display: flex;
+    margin: 130px 250px;
+}
+
+/* bax img */
+.part3-img>img {
+    width: 648px;
+    height: 530px;
+    padding-right: 70px;
+}
+
+.part3-text>h1 {
+    font-size: 90px;
+    font-family: "Aleo";
+    color: rgb(27, 110, 199);
+    font-weight: bold;
+    /* line-height: 1.2; */
+    text-align: start;
+    padding-bottom: 27px;
+}
+
+.part3-text>p {
+    font-size: 20px;
+    font-family: "Montserrat";
+    color: rgb(26, 26, 26);
+    line-height: 1.3;
+    text-indent: 50px;
+    text-align: justify;
+    letter-spacing: 2px;
+}
+
+/* **********************************************************
+**************************part 4****************************
+********************************************************** */
+
+.part4 {
+    width: 100%;
+    height: 98.4vh;
+    background-color: rgb(27, 110, 199);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    position: relative;
+}
+
+/* statistics text */
+.part4>h1 {
+    font-size: 120px;
+    font-family: "Aleo";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    /* line-height: 1.2; */
+    text-align: center;
+    padding-top: 82px;
+}
+
+
+/* circle main box */
+.part4-1 {
+    width: 1500px;
+    height: 600px;
+    /* border: 1px solid; */
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+/* circle-in box */
+.part4-1-1 {
+    width: 800px;
+    /* border: 1px solid; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.part4-1-1>h1 {
+    width: 350px;
+    height: 350px;
+    font-size: 105px;
+    /* padding: 0px 0px 50px; */
+    border: 16px solid;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.part4-1-1>h1:hover{
+    color: rgb(0, 0, 0);
+    border: 16px solid rgb(0, 0, 0);
+    transition-duration: 2s;
+}
+
+.part4-1-1>p {
+    font-size: 24px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.2;
+    text-align: center;
+    padding-top: 90px;
+
+}
+.part4-1-1>p:hover {
+    color: rgb(128, 0, 0);
+    transition-duration: 2s;
+}
+
+
+/* **********************************************************
+**************************part 5****************************
+********************************************************** */
+.part5 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 238, 220);
+}
+
+
+/* shape position */
+.part5-shape {
+    width: 200px;
+    position: relative;
+    top: -62px;
+    left: 1604px;
+    transform: scaleX(-1);
+}
+
+.part5-shape2 {
+    width: 350px;
+    position: relative;
+    top: 35px;
+    left: 690px;
+    transform: scaleX(-1);
+}
+
+.part5-shape3 {
+    width: 236px;
+    position: relative;
+    top: 614px;
+    left: 1084px;
+    transform: scaleX(-1);
+}
+
+.part5-shape4 {
+    width: 250px;
+    position: relative;
+    top: 600px;
+    left: 284px;
+    transform: scaleX(-1);
+}
+
+/* main box  */
+.part5-img {
+    width: 1550px;
+    height: 600px;
+    /* border: 1px solid; */
+    display: flex;
+    margin: -75px 200px;
+}
+
+/* bax img */
+.part5-img>img {
+    width: 600px;
+    height: 470px;
+    padding-left: 0px;
+}
+
+.part5-text>h1 {
+    font-size: 90px;
+    font-family: "Aleo";
+    color: rgb(27, 110, 199);
+    font-weight: bold;
+    /* line-height: 1.2; */
+    text-align: start;
+    padding-bottom: 27px;
+}
+
+.part5-text>p {
+    font-size: 18px;
+    font-family: "Montserrat";
+    color: rgb(26, 26, 26);
+    line-height: 1.3;
+    text-indent: 40px;
+    text-align: justify;
+    letter-spacing: 1px;
+    padding-right: 250px;
+
+}
+
+
+/* **********************************************************
+**************************part 6****************************
+********************************************************** */
+.part6 {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-image: url(img/part\ 6\ background.png);
+    color: white;
+}
+
+.part6-img {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(139 5 0 / 29%);
+}
+
+.part6 h1 {
+    font-size: 44px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    /* line-height: 1.2; */
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 419px;
+    padding: 0px 300px;
+}
+
+
+/* **********************************************************
+**************************part 7****************************
+********************************************************** */
+.part7 {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 238, 220);
+}
+
+
+/* shape position */
+.part7-shape {
+    width: 170px;
+    position: relative;
+    top: 143px;
+    left: 150px;
+}
+
+.part7-shape2 {
+    width: 315px;
+    position: relative;
+    top: 177px;
+    left: 1370px;
+}
+
+.part7-shape3 {
+    width: 230px;
+    position: relative;
+    top: 607px;
+    left: -262px;
+}
+
+.part7-shape4 {
+    width: 240px;
+    position: relative;
+    top: 614px;
+    left: 776px;
+}
+
+.part7>h1 {
+    font-size: 80px;
+    font-family: "Aleo";
+    color: rgb(77, 128, 228);
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.part7>p {
+    font-size: 35px;
+    font-family: "Montserrat";
+    color: rgb(26, 26, 26);
+    line-height: 1.2;
+    text-align: center;
+    padding-top: 50px;
+    padding: 10px 500px;
+
+}
+
+.part7>input {
+
+    background-color: rgb(255, 255, 255);
+    width: 750px;
+    height: 63px;
+    border-radius: 30px;
+    border: none;
+    padding-left: 35px;
+    font-size: 20px;
+    /* z-index: 39; */
+    margin-top: 120px;
+    margin-left: 550px;
+    align-items: center;
+
+}
+
+.part7>button {
+    background-color: rgb(77, 128, 228);
+    width: 222px;
+    height: 65px;
+    z-index: 41;
+    border-radius: 30px;
+    font-size: 25px;
+    border: none;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.2;
+    text-align: center;
+    position: relative;
+    left: -100px;
+    top: 2px;
+}
+
+
+
+/* **********************************************************
+**************************FOOTER****************************
+********************************************************** */
+.footer {
+    width: 100%;
+    height: 80vh;
+    color: white;
+    padding: 1px 0px;
+    background-color: rgb(17, 17, 17);
+
+}
+
+.footer-main {
+    width: 1350px;
+    height: 500px;
+    /* border: 1px solid white; */
+    margin: 200px 320px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-in {
+    width: 433px;
+    height: 499px;
+    /* border: 1px solid white; */
+    display: flex;
+    flex-direction: column;
+
+}
+
+.footer-in>h1 {
+
+    font-size: 35px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.24;
+    padding-bottom: 35px;
+}
+
+.footer-in>h6 {
+    font-size: 16px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    line-height: 1.722;
+    text-align: left;
+}
+
+.footer-in>ul {
+    padding-left: 50px;
+}
+
+.footer-in>ul {
+    font-size: 16px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    line-height: 1.722;
+    text-align: left;
+}
+
+.footer-in3 {
+    display: flex;
+    padding: 0px 25px;
+}
+
+.footer-in3 img {
+    width: 30px;
+    height: 25px;
+    /* display: inline; */
+}
+
+.footer-in3 p {
+    font-size: 16px;
+    font-family: "Montserrat";
+    color: rgb(255, 255, 255);
+    line-height: 1.722;
+    text-align: left;
+    padding-left: 10px;
+}

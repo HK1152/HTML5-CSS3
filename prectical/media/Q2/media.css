@@ -1,0 +1,161 @@
+@media (min-width: 350px) {
+
+    .link {
+        display: none;
+    }
+
+    .bar {
+        display: block;
+        margin-left: 5em;
+    }
+
+    #checkbtn:checked~.link {
+        display: block;
+        background-color: rgba(12, 2, 18, 0.551);
+        backdrop-filter: blur(5px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top: 152px;
+        width: 350px;
+        text-align: center;
+    }
+
+    .img {
+        width: 550px;
+        padding-left: 0px;
+    }
+
+    .bar {
+        display: block;
+        margin-left: 6em;
+    }
+
+    svg {
+        width: 44px;
+        padding: 0px 10px 0 0;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 0px;
+        padding-left: 0px;
+    }
+
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .img {
+        width: 257px;
+        padding: 0px;
+    }
+    svg {
+        width: 44px;
+        padding: 0px 0px 0 0;
+        margin: 0 0 0 165px;
+    }
+    #checkbtn:checked~.link {
+        top: 162px;
+        width: 576px;
+
+    }
+    .bar {
+        display: block;
+        margin-left: 15em;
+    }
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+
+    .img {
+        width: 257px;
+        padding: 0px;
+    }
+    .bar {
+        display: none;
+        margin-left: 60em;
+    }
+    .link {
+        display: flex;
+    }
+
+    .checkbox {
+        display: none;
+    }
+
+    nav {
+        width: 768px;
+        height: 200px;
+        /* border: 2px solid white; */
+        display: flex;
+        justify-content: flex-start;
+        overflow: hidden;
+    }
+
+    #checkbtn:checked~.link {
+        display: none;
+    }
+    nav ul li {
+        color: white;
+        list-style-type: none;
+        font-size: 20px;
+        font-family: "Montserrat";
+        color: rgb(255, 255, 255);
+        text-align: center;
+        padding: 0 0px 0 37px;
+    }
+
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+
+    nav ul {
+        display: flex;
+        gap: 40px;
+    }
+    .link {
+        display: flex;
+        padding: 0 0 0 0px;
+        margin: 0px 0 0 39px;
+    }
+    nav {
+        width: 992px;
+        height: 200px;
+        /* border: 2px solid white; */
+        display: flex;
+        justify-content: flex-start;
+        overflow: hidden;
+    }
+}
+
+/* // X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    nav ul {
+        display: flex;
+        gap: 40px;
+        font-size: 18px;
+
+    }
+    .link {
+        display: flex;
+        padding: 0 0 0 0px;
+        margin: 0px 0 0 800px;
+        font-size: 18px;
+    }
+    nav {
+        width: 1880px;
+        height: 200px;
+        /* border: 2px solid white; */
+        display: flex;
+        justify-content: flex-start;
+        overflow: hidden;
+    }
+    
+}
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1880px) {
+
+}

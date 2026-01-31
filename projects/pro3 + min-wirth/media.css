@@ -1,0 +1,134 @@
+
+/* // X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) { 
+    nav{
+        width: 100%;
+        height: 200px;
+    }
+    .part1 img{
+        width: 550px;
+        padding-left: 35px;
+    }
+    .part1 ul{
+        gap: 40px;
+        padding-left: 0px;
+    }
+    .part1 li{
+            font-size: 19px;
+                   
+    }
+
+ }
+
+
+/* // Large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) { 
+    .part1{
+        width: 88em;
+        height: 64em;
+        background-position-x: center;
+    } 
+
+ }
+
+/* // Medium devices (tablets, less than 992px) */
+@media (max-width: 992px) { 
+    .part1{
+        width: 81em;
+        height: 71em;
+        background-position-x: center;
+    } 
+
+ }
+
+/* // Small devices (landscape phones, less than 768px) */
+@media (max-width: 766px) { 
+    .part1{
+        width: 80em;
+        height: 103em;
+        background-position-x: center;
+    }
+    
+    .link{
+        display: none;
+    }
+  
+    
+    .bar{
+        display: block;
+       margin-left: 35em;
+
+    }
+    #checkbtn:checked ~ .link {
+        display: block;
+        background-color: rgba(12, 2, 18, 0.551);
+        backdrop-filter: blur(10px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top:152px;
+        width:80em;
+        text-align:center;
+  
+    }
+    .link li{
+        padding: 5px;
+        font-size: 29px;
+        font-weight: 600;
+    }
+    .intro{
+        padding-top: 95px;
+    }
+    .part1 button{
+        width: 300px;
+        height: 75px;
+       font-size: 45px;
+    }
+}
+
+
+
+
+
+/* // X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {  
+    .part1{
+        width: 80em;
+      height: 121em;
+        background-position-x: center;
+    } 
+    .link{
+        display: none;
+    }
+  
+    
+    .bar{
+        display: block;
+       margin-left: 35em;
+
+    }
+    #checkbtn:checked ~ .link {
+        display: block;
+        background-color: rgba(12, 2, 18, 0.551);
+        backdrop-filter: blur(10px);
+        color: rgb(255, 255, 255);
+        position: absolute;
+        top:152px;
+        width:80em;
+        text-align:center;
+  
+    }
+    .link li{
+        padding: 10px;
+        font-size: 60px;
+        font-weight: 600;
+    }
+    .intro{
+        padding-top: 450px;
+    }
+    .part1 button{
+        width: 300px;
+        height: 75px;
+       font-size: 45px;
+    }
+
+ }

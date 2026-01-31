@@ -1,0 +1,48 @@
+.colorss {
+    background-color: rgb(19, 19, 19);
+    color: white;
+}
+
+.accordion-item {
+    background-color: black;
+    color: white;
+    border: 1px solid rgb(78, 78, 78);
+    
+}
+.accordion-header {
+    margin: 0px 0 10px 0px;
+
+}
+
+.accordion-button {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.accordion-button:hover {
+    background-color: rgb(45, 45, 45);
+    color: white;
+}
+
+
+.accordion-button:not(.collapsed) {
+    background-color: rgb(25, 25, 25);
+    color: white;
+    border-radius: 15px;
+}
+.accordion-body {
+    background-color: rgb(25, 25, 25);
+    color: white;
+    border-radius: 20px;
+}
+
+.accordion-button::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%23ffffff' d='M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z'/%3E%3C/svg%3E");
+    transform: none !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='%23ffffff' d='M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z'/%3E%3C/svg%3E");
+}
+

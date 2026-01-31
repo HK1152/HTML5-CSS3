@@ -1,0 +1,107 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+}
+.main1{
+    width: 1200px;
+    height: 600px;
+    /* border: 1px solid; */
+    margin: 140px 400px;
+    display: flex;
+    box-shadow: 0px 5px 100px rgba(0, 0, 0, 0.68);
+
+
+}
+.topcolor,.downcolor,.topcolor2,.downcolor2{
+    width: 50px;
+    height: 50%;
+}
+.topcolor
+{
+    background-color: rgb(66, 14, 52);
+}
+.downcolor
+{
+    background-color: rgb(247, 54, 195);
+}
+.topcolor2{
+    background-color: rgb(134, 62, 2);
+}
+.downcolor2{
+    background-color: rgb(252, 229, 209);
+}
+
+.text
+{
+    width: 700px;
+    height: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+nav{
+    display: flex;
+    padding: 10px 0px;
+    border-bottom: 1px solid rgba(202, 202, 202, 0.243);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.34)30%, rgba(255, 255, 255, 0)100%);
+
+}
+nav a, a{
+    display: block;
+    color: #333;
+    text-decoration: none;
+   
+  }
+  nav a{
+    font-weight: bold;
+    padding: 15px 200px 12px 315px;
+    font-size: 35px;
+  }
+.down{
+    height: 80%;
+    padding: 0px 100px 0px 50px;
+}
+
+.down h1{
+    font-size: 40px;
+    padding: 0px 0px 30px 0px;
+    line-height: 50px;
+}
+.down p{
+    line-height: 30px;
+}
+.down a{
+    padding: 30px 0px;
+    color: blue;
+}
+img{
+    width: 100%;
+}
+
+.img,.img2
+{
+    background-image: url(img/post\ 5.jpg);
+    height: 100%;
+    width: 450px;
+    object-fit: cover;
+    background-size:100% 100%;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+.img2{
+    background-image: url(img/car\ 1.jpg);
+   
+}
+img{
+    width: 200px;
+    position: absolute;
+    right: -31px;
+    top: -12px;
+}
